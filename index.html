@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -7,144 +7,123 @@
       name="description"
       content="Portfolio of Shamikh Rahim — web designer, photographer, and creative technologist based in Vancouver."
     />
-    <title>Shamikh Rahim's Portfolio</title>
-
-    <!-- FONTS -->
-    <!-- <link
-      href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;600;700&display=swap"
-      rel="stylesheet"
-    /> -->
+    <title>Shamikh Rahim — Portfolio</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
       rel="stylesheet"
     />
-
     <link rel="stylesheet" href="style.css" />
   </head>
 
   <body>
-    <!-- HEADER -->
     <header class="site-header">
       <div class="header-inner">
-        <h1 class="logo">Shamikh Rahim</h1>
-        <a href="index.html" class="logo-btn">
-          <img
-            src="img/MyLogo1.png"
-            width="75"
-            height="50"
-            alt="Logo of Shamikh Rahim"
-          />
+        <a href="index.html" class="brand-link">
+          <span class="brand-mark">SR</span>
+          <span class="brand-name">Shamikh Rahim</span>
         </a>
-        <!-- THIS IS MY LOGO -->
         <nav class="site-nav">
           <ul>
             <li><a href="index.html">Home</a></li>
-
-            <li><a href="visualizations.html">Visualizations</a></li>
-            <li>
-              <a href="vl_visualizations.html">Vega-Lite Visualizations</a>
-            </li>
+            <li><a href="projects.html">Work</a></li>
+            <li><a href="photography.html">Photography</a></li>
           </ul>
         </nav>
       </div>
     </header>
 
-    <!-- HERO/WRAPPER FEATURE -->
-    <!-- https://www.w3schools.com/html/html_layout.asp -->
-    <section class="feature-wrapper">
-      <div class="feature-image">
-        <img
-          src="img/McBrideLogoFinal.png"
-          alt="McBride OMAC Taekwondo Identity Redesign"
-          width="400"
-          height="400"
-        />
-      </div>
-
-      <div class="feature-content">
-        <h2 class="feature-label">Feature Project</h2>
-        <h3 class="feature-title">McBride OMAC Taekwondo</h3>
-        <p>
-          A complete brand system including primary + secondary marks,
-          typography, colour system, and applied mockups.
-        </p>
-
-        <!-- <a href="project.html" class="index-btn">View Full Project</a> -->
-      </div>
-    </section>
-
-    <!-- MAIN -->
     <main>
-      <!-- ABOUT -->
-      <section id="about" class="section about-section">
+      <section class="hero-panel">
+        <div class="hero-copy">
+          <p class="eyebrow">destination · unfold paths · moments</p>
+          <h1>Creative direction with analogue warmth and modern clarity.</h1>
+          <p>
+            I’m a Vancouver-based designer, photographer, and creative
+            technologist shaping meaningful visual systems, identity work, and
+            photographic stories.
+          </p>
+          <div class="hero-actions">
+            <a class="hero-button" href="#about">About Me</a>
+            <a class="hero-link" href="photography.html">View Photography</a>
+          </div>
+        </div>
+
+        <div class="hero-frame">
+          <div class="hero-image-frame">
+            <img
+              src="img/McBrideLogoFinal.png"
+              alt="McBride OMAC Taekwondo identity design"
+            />
+            <div class="hero-tags">
+              <span>여행</span>
+              <span>운송</span>
+              <span>경로</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section paper-card">
         <div class="section-header">
           <h2>About Me</h2>
         </div>
-        <!-- INLINE CONTENT FOR NOW, MAYBE SEPARATE INTO SECTION-BODY HEADINGS LATER -->
-
         <div class="section-body">
           <p>
-            Hi, I’m <strong>Shamikh Rahim</strong> a web and graphic designer,
+            Hi, I’m <strong>Shamikh Rahim</strong>, a web and graphic designer,
             photographer, and creative problem solver based in Vancouver, BC. I
             study Interactive Arts & Technology at Simon Fraser University,
             where I combine design thinking with narrative clarity across visual
             and digital mediums.
           </p>
-
           <p>
             My work spans branding, web development, and content creation. Most
-            recently, I accomplished a full identity overhaul for McBride OMAC
+            recently, I completed a full identity overhaul for McBride OMAC
             Taekwondo. Outside of design, photography helps me slow down and
             document the world with intention, often shot on my Fujifilm X-T50.
           </p>
         </div>
       </section>
 
-      <!-- EDUCATION -->
-      <section id="education" class="section education-section">
+      <section id="experience" class="section paper-card">
         <div class="section-header">
-          <h2>Education</h2>
+          <h2>Experience</h2>
         </div>
-        <!-- INLINE CONTENT FOR NOW, MAYBE SEPARATE INTO SECTION-BODY HEADINGS LATER -->
-        <div class="section-body">
-          <p>
-            <strong
-              >Simon Fraser University, School of Interactive Arts &
-              Technology</strong
-            ><br />
-            Concentration in Mobile + Web Development<br />
-            Four-time Dean’s Honour Roll (3.5+ GPA)<br />
-            President’s Honour Roll (4.0+ GPA)
-          </p>
+        <div class="timeline">
+          <article class="timeline-item">
+            <h3>Simon Fraser University</h3>
+            <p class="meta">Interactive Arts & Technology</p>
+            <p>
+              Concentration in mobile + web development with a focus on visual
+              systems, interaction design, and storytelling for digital
+              experiences.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <h3>Brand Systems & Identity</h3>
+            <p class="meta">Design, research, and applied mockups</p>
+            <p>
+              Building identity systems that connect heritage, typography, and
+              colour into memorable visual worlds.
+            </p>
+          </article>
         </div>
       </section>
 
-      <!-- PROJECTS -->
-      <section id="projects" class="section projects-section">
+      <section id="projects" class="section paper-card">
         <div class="section-header">
-          <h2>Projects</h2>
+          <h2>Featured Projects</h2>
         </div>
-
         <div class="projects-grid">
-          <!-- PROJECT 1 -->
           <article class="project-card">
-            <img
-              src="./img/McBrideLogoFinal.png"
-              alt="McBride OMAC Taekwondo Identity Redesign"
-              width="200"
-              height="200"
-            />
-
-            <img
-              src="./img/LegacyDesignFinal.png"
-              alt="McBride OMAC Taekwondo Identity Redesign image 2"
-              width="400"
-              height="200"
-            />
-
+            <div class="project-image">
+              <img
+                src="img/McBrideLogoFinal.png"
+                alt="McBride OMAC Taekwondo identity redesign"
+              />
+            </div>
             <div class="project-info">
               <h3>McBride OMAC Taekwondo Identity Redesign</h3>
               <p>
@@ -153,49 +132,34 @@
                 brand through historical research, iterative sketching, vector
                 refinement, and applied mockups.
               </p>
-              <!-- <a href="project.html" class="project-btn">Read More</a> -->
             </div>
           </article>
         </div>
       </section>
 
-      <!-- CONTACT -->
-      <!-- https://www.w3schools.com/howto/howto_css_contact_form.asp -->
-      <section id="contact" class="section contact-section">
+      <section id="contact" class="section paper-card">
         <div class="section-header">
-          <h2>Contact Me</h2>
+          <h2>Contact</h2>
         </div>
-
         <div class="section-body">
           <p class="contact-intro">
             Have a question or want to work together? Send me a message.
           </p>
-
           <form class="contact-form" action="#" method="post">
             <div class="form-group">
               <label for="name">Name</label>
               <input id="name" name="name" type="text" required />
             </div>
-
             <div class="form-group">
               <label for="email">Email</label>
               <input id="email" name="email" type="email" required />
             </div>
-
             <div class="form-group">
               <label for="message">Message</label>
-              <textarea
-                id="message"
-                name="message"
-                rows="5"
-                required
-              ></textarea>
+              <textarea id="message" name="message" rows="5" required></textarea>
             </div>
-
             <button type="submit" class="contact-btn">Send Message</button>
           </form>
-
-          <!-- External Links -->
           <div class="contact-links-wrapper">
             <h3>Find Me Online</h3>
             <ul class="contact-links">
@@ -203,11 +167,15 @@
                 <a
                   href="https://www.linkedin.com/in/shamikh-rahim"
                   target="_blank"
+                  rel="noreferrer noopener"
                   >LinkedIn</a
                 >
               </li>
               <li>
-                <a href="https://shotsbyshamikh.myportfolio.com" target="_blank"
+                <a
+                  href="https://shotsbyshamikh.myportfolio.com"
+                  target="_blank"
+                  rel="noreferrer noopener"
                   >View My Full Photography</a
                 >
               </li>
@@ -216,13 +184,9 @@
         </div>
       </section>
     </main>
-    <script src="main.js"></script>
-    <script src="vis.js"></script>
 
-    <!-- FOOTER  -->
     <footer class="site-footer">
       <p>&copy; 2026 Shamikh Rahim</p>
-      <!-- https://www.w3schools.com/html/html_symbols.asp -->
     </footer>
   </body>
 </html>
